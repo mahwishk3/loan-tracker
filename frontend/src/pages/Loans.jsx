@@ -20,13 +20,13 @@ const Loans = () => {
   });
   const [error, setError] = useState('');
   // eslint-disable-next-line
-  useEffect(() => {
-    if (!user) {
-      navigate('/login');
-      return;
-    }
-    fetchLoans();
-  }, [user]);
+useEffect(() => {
+  if (!user) {
+    navigate('/login');
+    return;
+  }
+  fetchLoans();
+}, [user, navigate]);  // ← Added 'navigate'
 
   const fetchLoans = async () => {
     try {

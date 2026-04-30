@@ -10,12 +10,12 @@ const Dashboard = () => {
   const [highRiskLoans, setHighRiskLoans] = useState([]);
    // eslint-disable-next-line
   useEffect(() => {
-    if (!user) {
-      navigate('/login');
-      return;
-    }
-    fetchData();
-  }, [user]);
+  if (!user) {
+    navigate('/login');
+    return;
+  }
+  fetchData();
+}, [user, navigate]);  // ← Added 'navigate'
 
   const fetchData = async () => {
     try {
