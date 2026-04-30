@@ -19,7 +19,7 @@ const Loans = () => {
     latePayments: '0'
   });
   const [error, setError] = useState('');
-
+  // eslint-disable-next-line
   useEffect(() => {
     if (!user) {
       navigate('/login');

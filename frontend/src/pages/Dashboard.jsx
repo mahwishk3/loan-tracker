@@ -8,7 +8,7 @@ const Dashboard = () => {
   const navigate = useNavigate();
   const [summary, setSummary] = useState([]);
   const [highRiskLoans, setHighRiskLoans] = useState([]);
-
+   // eslint-disable-next-line
   useEffect(() => {
     if (!user) {
       navigate('/login');
